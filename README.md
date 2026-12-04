@@ -106,3 +106,25 @@ Perfiles: [GitHub](https://github.com/selguetagodoy) · [LinkedIn](https://cl.li
 - [Atlas de la Desconexión Digital de Chile](https://selguetagodoy.github.io/atlas-desconexion-digital-chile.html) — lectura territorial de la brecha digital.
 - [Latin America Digital Infrastructure](https://selguetagodoy.github.io/dataset-latin-america-digital-infrastructure.html) — conectividad e infraestructura digital comparada en América Latina.
 
+
+## Chile: actualización trimestral Q3 2026 (julio–septiembre)
+
+Actualización de la rama de desarrollo al 3 de diciembre de 2026; no modifica el snapshot DOI ni la serie anual internacional. Se incorporan nueve archivos derivados de [Chile Digital Inclusion](https://github.com/selguetagodoy/Chile-Digital-Inclusion/tree/main/data/ookla), incluyendo 681 observaciones comuna × red, 32 región × red, rankings, controles espaciales y serie 2024Q1–2026Q3. Los tiles completos permanecen en ese repositorio canónico.
+
+| Red | Tests | Descarga (Mbps) | Subida (Mbps) | Latencia (ms) |
+|---|---:|---:|---:|---:|
+| Fija | 637455 | 422.733 | 364.356 | 9.281 |
+| Móvil | 137207 | 90.920 | 20.343 | 36.679 |
+
+Promedios de tiles ponderados por tests; no equivalen a medianas del Speedtest Global Index ni a cobertura de hogares. Fuente: [Speedtest® by Ookla® Global Fixed and Mobile Network Performance Maps](https://github.com/teamookla/ookla-open-data), licencia [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Análisis de Sebastián Elgueta Godoy. La licencia de origen se mantiene para los datos derivados.
+
+- [chile_2026q3_summary.csv](data/q3-2026/chile_2026q3_summary.csv)
+- [chile_2026q2_vs_2026q3.csv](data/q3-2026/chile_2026q2_vs_2026q3.csv)
+- [chile_2024q1_2026q3_longitudinal.csv](data/q3-2026/chile_2024q1_2026q3_longitudinal.csv)
+- [chile_2026q3_communes.csv](data/q3-2026/chile_2026q3_communes.csv)
+- [chile_2026q3_regions.csv](data/q3-2026/chile_2026q3_regions.csv)
+- [chile_2026q3_commune_rankings.csv](data/q3-2026/chile_2026q3_commune_rankings.csv)
+- [chile_2026q2_vs_2026q3_communes.csv](data/q3-2026/chile_2026q2_vs_2026q3_communes.csv)
+- [chile_2026q2_vs_2026q3_regions.csv](data/q3-2026/chile_2026q2_vs_2026q3_regions.csv)
+- [spatial_assignment_coverage_q2_q3.csv](data/q3-2026/spatial_assignment_coverage_q2_q3.csv)
+

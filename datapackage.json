@@ -32,6 +32,78 @@
       "mediatype": "text/csv",
       "bytes": 838,
       "git_blob_sha": "dee2f8810f965a0dc3cfc818ab5017869b22f99d"
+    },
+    {
+      "name": "chile-2026q3-summary",
+      "path": "data/q3-2026/chile_2026q3_summary.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "bytes": 847,
+      "git_blob_sha": "987ddb3aa2d8059a7df3fbbdc558c15c8d6699d6"
+    },
+    {
+      "name": "chile-2026q2-vs-2026q3",
+      "path": "data/q3-2026/chile_2026q2_vs_2026q3.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "bytes": 531,
+      "git_blob_sha": "af85b915afdb4519079c54ece90cc5c93290f094"
+    },
+    {
+      "name": "chile-2024q1-2026q3-longitudinal",
+      "path": "data/q3-2026/chile_2024q1_2026q3_longitudinal.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "bytes": 7287,
+      "git_blob_sha": "3fa8de5c5cb6e1ef33659494fcc02dfbd51b3e18"
+    },
+    {
+      "name": "chile-2026q3-communes",
+      "path": "data/q3-2026/chile_2026q3_communes.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "bytes": 108961,
+      "git_blob_sha": "c50506d32ec31903f17b08e80a794a5fda779c81"
+    },
+    {
+      "name": "chile-2026q3-regions",
+      "path": "data/q3-2026/chile_2026q3_regions.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "bytes": 4718,
+      "git_blob_sha": "1aeb3674bbac92c757a18f6f6a8f9364150e24a2"
+    },
+    {
+      "name": "chile-2026q3-commune-rankings",
+      "path": "data/q3-2026/chile_2026q3_commune_rankings.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "bytes": 73843,
+      "git_blob_sha": "88f1dae8306c77b6caaa33afb4ffb3aa6320417c"
+    },
+    {
+      "name": "chile-2026q2-vs-2026q3-communes",
+      "path": "data/q3-2026/chile_2026q2_vs_2026q3_communes.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "bytes": 155474,
+      "git_blob_sha": "0e4ec706eb6913f62007377343fb3786f35df31d"
+    },
+    {
+      "name": "chile-2026q2-vs-2026q3-regions",
+      "path": "data/q3-2026/chile_2026q2_vs_2026q3_regions.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "bytes": 7102,
+      "git_blob_sha": "16be85ceb1b30e35c05152706bd6e88f83eab5c4"
+    },
+    {
+      "name": "spatial-assignment-coverage-q2-q3",
+      "path": "data/q3-2026/spatial_assignment_coverage_q2_q3.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "bytes": 548,
+      "git_blob_sha": "a83b530426fbe50a8969b2f87c733233cdbbe156"
     }
   ]
 }
